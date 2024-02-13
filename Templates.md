@@ -22,6 +22,7 @@ description *(set in the config)*
 - `{{ siteImage }}` - Site image *(set in the config)*
 - `{{ baseURL }}` - Base URL for the site *(set in the config)*
 - `{{ defaultTheme }}` - The default theme *(set in the config)*
+- `{{ templateRefreshInterval }}` - The template refresh interval *(set in the config)*
 - `{{ postRefreshInterval }}` - The post refresh interval *(set in the config)*
 - `{{ dateString }}` - The string to format dates *(set in the config)*
 - `{{ rss.title }}` - RSS title *(set in the config)*
