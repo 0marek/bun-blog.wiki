@@ -56,12 +56,20 @@ These templates are only usable on a post page.
 # Components
 These templates contain HTML components.
 
+## Global
+These templates can be used everywhere.
 - `{{ components.navbar }}` - Navbar component
 
 # Pages
 These templates contain full pages.
 
 ## Global
+These templates can be used everywhere.
+
+- `{{ pages.error.403 }}` - The 403 error page
+- `{{ pages.error.404 }}` - The 404 error page
 
 ## Post
+These templates are only usable on a post page.
+
 - `{{ pages.post }}` - The page of the post you're viewing
