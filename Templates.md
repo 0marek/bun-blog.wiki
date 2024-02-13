@@ -68,6 +68,7 @@ These templates contain full pages.
 ## Global
 These templates can be used everywhere.
 
+- `{{ pages.index }}` - The index page
 - `{{ pages.error.403 }}` - The 403 error page
 - `{{ pages.error.404 }}` - The 404 error page
 
