@@ -58,7 +58,9 @@ These templates contain HTML components.
 
 ## Global
 These templates can be used everywhere.
-- `{{ components.navbar }}` - Navbar component
+- `{{ components.navbar }}` - Navbar
+- `{{ components.cards.post }}` - Post card
+- `{{ components.cards.author }}` - Author card
 
 # Pages
 These templates contain full pages.
