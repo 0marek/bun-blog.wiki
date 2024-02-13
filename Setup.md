@@ -15,6 +15,6 @@ You need [Bun](https://bun.sh) for this project. If you don't have it, you can i
     ```
 
 4. Write your posts inside the `posts` directory using [Markdown](https://www.markdownguide.org/basic-syntax/) and [Frontmatter](https://jekyllrb.com/docs/front-matter/) following the examples in that folder. You can also use subdirectories to organize your posts.
-    - **TIP:** Use `draft: true` to prevent a post being parsed.
+    - **TIP:** Use `draft: true` to skip a post while parsing.
 
 5. Enjoy your blog! 🔥
