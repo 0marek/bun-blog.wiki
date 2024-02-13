@@ -1,7 +1,5 @@
 Templates are used to show up-to-date content on pages or components.
 
-**⚠️ This is not a complete list. There may be templates missing or not have their name updated.**
-
 **Template types:**
 - [Variables](#variables)
 - [Components](#components)
@@ -36,26 +34,59 @@ description *(set in the config)*
 - `{{ server.host }}` - Address the server is listening on *(set in the config)*
 - `{{ server.port }}` - Port the server is listening on *(set in the config)*
 
+### Posts
+- `{{ posts.(post).title }}` - Shows the title of the post that has the `(post)` id
+- `{{ posts.(post).coverImage }}` - Shows the cover image url of the post that has the `(post)` id
+- `{{ posts.(post).author }}` - Shows the author (see [Authors](#authors) for the variables and replace `authors.(author)` with `posts.(post).author`) of the post that has the `(post)` id
+- `{{ posts.(post).draft }}` - Shows the draft status of the post that has the `(post)` id
+- `{{ posts.(post).pubDate }}` - Shows the publish date of the post that has the `(post)` id
+- `{{ posts.(post).editedDate }}` - Shows the last edit date of the post that has the `(post)` id
+- `{{ posts.(post).description }}` - Shows the description of the post that has the `(post)` id
+- `{{ posts.(post).tags }}` - Shows the tags of the post that has the `(post)` id
+- `{{ posts.(post).id }}` - Shows the id of the post that has the `(post)` id
+- `{{ posts.(post).formattedDate }}` - Shows the formatted date of the post that has the `(post)` id *(formatted using the format set in the config)*
+- `{{ posts.(post).date }}` - Shows the most recent date of the post that has the `(post)` id (can be the publish date or the last edit date depending on which is more recebnt)
+- `{{ posts.(post).fileName }}` - Shows the file name of the post that has the `(post)` id
+- `{{ posts.(post).content }}` - Shows the content of the post that has the `(post)` id
+- `{{ posts.(post).coverImageHtml }}` -Shows the cover image html of the post that has the `(post)` id
+- `{{ posts.(post).tagsHtml }}` - Shows the tags html of the post that has the `(post)` id
+
+### Authors
+- `{{ authors.(author).displayName }}` - Shows the display name of the author that has the `(author)` id
+- `{{ authors.(author).avatar }}` - Shows the avatar url of the author that has the `(author)` id
+- `{{ authors.(author).avatarHtml }}` - Shows the avatar html of the author that has the `(author)` id
+- `{{ authors.(author).fileName }}` - Shows the file name of the author that has the `(author)` id (if it's in the `authors` folder)
+- `{{ authors.(author).content }}` - Shows the content (description) of the author that has the `(author)` id
+- `{{ authors.(author).id }}` - Shows the id of the author that has the `(author)` id
+- `{{ authors.(author).posts }}` - Shows the posts (in cards) of the author that has the `(author)` id
+- `{{ authors.(author).postsHtml }}` - Shows the posts (in cards) html of the author that has the `(author)` id
+- `{{ authors.(author).postsCount }}` - Shows the post count of the author that has the `(author)` id
+
+### Tags
+- `{{ tags.(tag).displayName }}` - Shows the display name of the tag that has the `(tag)` id
+- `{{ tags.(tag).image }}` - Shows the image url of the tag that has the `(tag)` id
+- `{{ tags.(tag).imageHtml }}` - Shows the image html of the tag that has the `(tag)` id
+- `{{ tags.(tag).fileName }}` - Shows the file name of the tag that has the `(tag)` id (if it's in the `tags` folder)
+- `{{ tags.(tag).content }}` - Shows the content (description) of the tag that has the `(tag)` id
+- `{{ tags.(tag).id }}` - Shows the id of the tag that has the `(tag)` id
+- `{{ tags.(tag).posts }}` - Shows the posts (in cards) of the tag that has the `(tag)` id
+- `{{ tags.(tag).postsHtml }}` - Shows the posts (in cards) html of the tag that has the `(tag)` id
+- `{{ tags.(tag).postsCount }}` - Shows the post count of the tag that has the `(tag)` id
+
 ## Post
 These templates are only usable on a post page.
 
-- `{{ post.title }}` - Post title
-- `{{ post.coverImage }}` - Post cover image
-- `{{ post.coverImageHtml }}` - HTML for the post cover image
-- `{{ post.author }}` - Post author
-- `{{ post.draft }}` - Is it a draft? (true/false)
-- `{{ post.pubDate }}` - Post publish date
-- `{{ post.editedDate }}` - Post last edit date
-- `{{ post.description }}` - Post description
-- `{{ post.tags }}` - Post tags
-- `{{ post.content }}` - Post content
-- `{{ post.id }}` - Post ID (slug)
-- `{{ post.date }}` - Most recent date (can be the publish date or the last edit Date)
-- `{{ post.fileName }}` - The file name of the post
-
-## Tag
+See [Posts](#posts) for the variables and replace `posts.(post)` with `post`.
 
 ## Author
+These templates are only usable on an author page.
+
+See [Authors](#authors) for the variables and replace `authors.(author)` with `author`.
+
+## Tag
+These templates are only usable on a tag page.
+
+See [Tags](#tags) for the variables and replace `tag.(tag)` with `tag`.
 
 
 # Components
@@ -77,20 +108,8 @@ These templates contain full pages.
 These templates can be used everywhere.
 
 - `{{ pages.index }}` - The index page
+- `{{ pages.post }}` - The post page *(post templates only get parsed if the page you're viewing is a post page)*
+- `{{ pages.tag }}` - The tag page *(tag templates only get parsed if the page you're viewing is a tag page)*
+- `{{ pages.author }}` - The author page *(author templates only get parsed if the page you're viewing is an author page)*
 - `{{ pages.error.403 }}` - The 403 error page
 - `{{ pages.error.404 }}` - The 404 error page
-
-## Post
-These templates are only usable on a post page.
-
-- `{{ pages.post }}` - The page of the post you're viewing
-
-## Tag
-These templates are only usable on a tag page.
-
-- `{{ pages.tag }}` - The page of the tag you're viewing
-
-## Author
-These templates are only usable on an author page.
-
-- `{{ pages.author }}` - The page of the author you're viewing
