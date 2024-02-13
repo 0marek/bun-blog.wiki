@@ -75,3 +75,13 @@ These templates can be used everywhere.
 These templates are only usable on a post page.
 
 - `{{ pages.post }}` - The page of the post you're viewing
+
+## Tag
+These templates are only usable on a tag page.
+
+- `{{ pages.tag }}` - The page of the tag you're viewing
+
+## Author
+These templates are only usable on an author page.
+
+- `{{ pages.author }}` - The page of the author you're viewing
