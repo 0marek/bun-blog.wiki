@@ -53,6 +53,10 @@ These templates are only usable on a post page.
 - `{{ post.date }}` - Most recent date (can be the publish date or the last edit Date)
 - `{{ post.fileName }}` - The file name of the post
 
+## Tag
+
+## Author
+
 
 # Components
 These templates contain HTML components.
@@ -62,6 +66,7 @@ These templates can be used everywhere.
 - `{{ components.navbar }}` - Navbar
 - `{{ components.cards.post }}` - Post card
 - `{{ components.cards.author }}` - Author card
+
 
 # Pages
 These templates contain full pages.
