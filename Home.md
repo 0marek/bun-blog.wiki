@@ -1,3 +1,5 @@
 Welcome to the Bun Blog wiki!
 
-This wiki will soon include formats, templates and interesting stuff in bun blog! 
+**⚠️ This wiki is not complete, but it's more up-to-date than the old readme.**
+
+Use the menu next to this text to navigate to other pages.
