@@ -66,6 +66,8 @@ These templates can be used everywhere.
 - `{{ components.navbar }}` - Navbar
 - `{{ components.cards.post }}` - Post card
 - `{{ components.cards.author }}` - Author card
+- `{{ components.lists.posts }}` - Post cards list
+- `{{ components.lists.authors }}` - Author cards list
 
 
 # Pages
