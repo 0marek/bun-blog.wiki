@@ -1,6 +1,6 @@
 Templates are used to show up-to-date content on pages or components.
 
-**⚠️ THIS IS NOT A COMPLETE LIST! THERE MAY BE TEMPLATES MISSING OR NOT HAVE THEIR NAME UPDATED!**
+**⚠️ This is not a complete list. There may be templates missing or not have their name updated.**
 
 **Template types:**
 - [Variables](#variables)
