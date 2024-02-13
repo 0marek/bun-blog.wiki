@@ -1,4 +1,4 @@
-**If you only have access to a static environment, you can check out [Static Building](static-building).**
+**If you only have access to a static environment, check out [Building](building).**
 
 You need [Bun](https://bun.sh) for this project. If you don't have it, you can install it using the script on their website.
 
