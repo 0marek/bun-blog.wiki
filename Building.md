@@ -1,7 +1,7 @@
-To build your project to static files, use:
+To build your website to static files, use:
 
 ```
-bun run buildStatic
+bun run build
 ```
 
 Now you can upload the contents of the build folder to your host.
