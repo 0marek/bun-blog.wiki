@@ -22,7 +22,7 @@ description *(set in the config)*
 - `{{ defaultTheme }}` - The default theme *(set in the config)*
 - `{{ templateRefreshInterval }}` - The template refresh interval *(set in the config)*
 - `{{ postRefreshInterval }}` - The post refresh interval *(set in the config)*
-- `{{ dateString }}` - The string to format dates *(set in the config)*
+- `{{ dateFormat }}` - The format to use when formatting dates *(set in the config)*
 - `{{ rss.title }}` - RSS title *(set in the config)*
 - `{{ rss.description }}` - RSS description *(set in the config)*
 - `{{ rss.generator }}` - RSS generator *(set in the config)*
