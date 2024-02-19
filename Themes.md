@@ -13,7 +13,7 @@ These are the themes that come with bun-blog.
 Screenshots coming soon.
 
 # Community Themes
-These are themes made by the community.
+These are the themes made by the community.
 
 **If you made a theme and want to add it here send it to my email (`me@marekk.net`) or make a pull request.**
 
