@@ -1,7 +1,8 @@
 To change your theme, use the `defaultTheme` option in `config.json`. There will be a client-specific theme selector implemented soon.
 
 # Table of contents
-- [Theme list](#theme-list)
+- [Default Themes](#default-themes)
+- [Community Themes](#community-themes)
 - [Make a theme](#make-a-theme)
 
 # Default Themes
