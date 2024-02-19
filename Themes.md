@@ -10,6 +10,7 @@ These are the themes that come with bun-blog.
 
 ## 🌃 Midnight
 - ID: `midnight`
+
 Screenshots coming soon.
 
 # Community Themes
